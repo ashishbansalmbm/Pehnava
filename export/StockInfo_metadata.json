@@ -1,8 +1,8 @@
 {
   "table": "StockInfo",
   "rows": 30978,
-  "salesRows": 12017,
+  "salesRows": 12027,
   "hasSalesHistory": true,
-  "timestamp": "2026-11-21T14:27:09+00:00",
-  "hash": "5997ee9b9d3d789cd04d8dfb865bd204"
+  "timestamp": "2026-11-22T06:19:24+00:00",
+  "hash": "f18ab5c3804253ce8690816f78b20449"
 }
